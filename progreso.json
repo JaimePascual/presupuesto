@@ -1280,7 +1280,7 @@
     "ultimaVez": 1783497890945
   },
   "08/1341/352.06": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
     "ultimaVez": 1796116301102
   },
@@ -1330,9 +1330,9 @@
     "ultimaVez": 1783666983134
   },
   "10/2412/221": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1783667002949
+    "ultimaVez": 1796118280660
   },
   "11/1351/489": {
     "aciertos": 1,
@@ -3073,5 +3073,10 @@
     "aciertos": 0,
     "fallos": 0,
     "ultimaVez": 1794906305311
+  },
+  "03/3411/473.16": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796118299068
   }
 }
