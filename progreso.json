@@ -3130,8 +3130,18 @@
     "ultimaVez": 1796289974199
   },
   "10/2311/231.00": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1796371016028
+  },
+  "04/9321/230.00": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796371164668
+  },
+  "07/1721/203": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796371174484
   }
 }
