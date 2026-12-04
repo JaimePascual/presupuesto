@@ -2100,9 +2100,9 @@
     "ultimaVez": 1787573023148
   },
   "01/9206/623.04": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1787573041827
+    "ultimaVez": 1796371223092
   },
   "10/2312/120.00": {
     "aciertos": 1,
@@ -3143,5 +3143,15 @@
     "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1796371174484
+  },
+  "04/9204/226.00": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796371196954
+  },
+  "11/1351/489.48": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796371205556
   }
 }
