@@ -435,9 +435,9 @@
     "ultimaVez": 1780553538570
   },
   "04/3121/121": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1780645245679
+    "ultimaVez": 1796804215956
   },
   "02/1513/121.12": {
     "aciertos": 0,
@@ -3165,8 +3165,13 @@
     "ultimaVez": 1796804150514
   },
   "04/9231/625.04": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1796804188500
+  },
+  "02/9332/632": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1796804240308
   }
 }
