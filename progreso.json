@@ -1530,9 +1530,9 @@
     "ultimaVez": 1784618034317
   },
   "05/4312/213": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1784710763750
+    "ultimaVez": 1797416152496
   },
   "06/3261/214.21": {
     "aciertos": 1,
@@ -3265,8 +3265,13 @@
     "ultimaVez": 1797416124865
   },
   "07/1711/131": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1797416137048
+  },
+  "05/4312/352.01": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1797416167482
   }
 }
