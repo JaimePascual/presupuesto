@@ -3305,8 +3305,18 @@
     "ultimaVez": 1797586816447
   },
   "11/1621/227.20": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1797586841063
+  },
+  "11/1621/120": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1797586860392
+  },
+  "07/1711/224": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1797586875896
   }
 }
