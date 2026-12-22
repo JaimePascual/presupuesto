@@ -530,7 +530,7 @@
     "ultimaVez": 1784617502536
   },
   "02/1501/352.05": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1797928196570
   },
@@ -900,9 +900,9 @@
     "ultimaVez": 1782109559549
   },
   "02/9332/227.22": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1782109598742
+    "ultimaVez": 1797928215801
   },
   "07/1701/227.04": {
     "aciertos": 1,
@@ -3353,5 +3353,10 @@
     "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1797928187003
+  },
+  "01/9121/231.99": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1797928242082
   }
 }
