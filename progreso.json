@@ -255,9 +255,9 @@
     "ultimaVez": 1780383447471
   },
   "01/9121/489": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1780383484695
+    "ultimaVez": 1798547521077
   },
   "02/1501/749": {
     "aciertos": 1,
@@ -1150,9 +1150,9 @@
     "ultimaVez": 1782893352587
   },
   "08/1341/203.20": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
-    "ultimaVez": 1782893360640
+    "ultimaVez": 1798442244376
   },
   "08/1301/227": {
     "aciertos": 1,
@@ -2907,7 +2907,7 @@
   "02/9331/830": {
     "aciertos": 1,
     "fallos": 0,
-    "ultimaVez": 1797495493224
+    "ultimaVez": 1798547576202
   },
   "10/2312/227.22": {
     "aciertos": 1,
@@ -3370,8 +3370,18 @@
     "ultimaVez": 1798441475992
   },
   "05/4312/212": {
-    "aciertos": 0,
+    "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1798442108399
+  },
+  "06/3341/482.53": {
+    "aciertos": 0,
+    "fallos": 0,
+    "ultimaVez": 1798442367217
+  },
+  "01/9203/151": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1798547566747
   }
 }
