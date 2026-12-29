@@ -2905,7 +2905,7 @@
     "ultimaVez": 1793794762728
   },
   "02/9331/830": {
-    "aciertos": 1,
+    "aciertos": 2,
     "fallos": 0,
     "ultimaVez": 1798547576202
   },
@@ -3383,5 +3383,15 @@
     "aciertos": 1,
     "fallos": 0,
     "ultimaVez": 1798547566747
+  },
+  "08/1532/619.00": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1798547605227
+  },
+  "07/1711/489": {
+    "aciertos": 1,
+    "fallos": 0,
+    "ultimaVez": 1798547641827
   }
 }
